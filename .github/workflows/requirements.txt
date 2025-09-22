@@ -1,0 +1,8 @@
+selenium
+pandas
+matplotlib
+seaborn
+openai
+python-telegram-bot==13.15
+webdriver-manager
+python-dotenv
